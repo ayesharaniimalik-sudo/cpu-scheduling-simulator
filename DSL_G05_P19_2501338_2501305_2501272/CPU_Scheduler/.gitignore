@@ -1,0 +1,9 @@
+*.exe
+*.o
+scheduler
+data/generator
+data/last_run_report.txt
+data/comparison_report.txt
+data/comparison.csv
+data/test_results.txt
+data/test_*.csv

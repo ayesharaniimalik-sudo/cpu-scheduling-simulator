@@ -7,9 +7,6 @@ GROUP MEMBERS
   Muhammad Saaib   2501305
   Sameer Tahir     2501272
 
-GITHUB REPOSITORY : <add link here>
-DEMO VIDEO        : <add link here>
-
 ------------------------------------------------------------------
 COMPILE (run these from this folder, the one that contains src/)
 ------------------------------------------------------------------

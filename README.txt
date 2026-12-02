@@ -57,3 +57,7 @@ DATA STRUCTURES (all written from scratch, no STL)
   Queue<T>           FCFS and MLFQ levels
   CircularQueue<T>   Round Robin
   MinHeap<T>         SJF and Priority with aging
+
+LINKS
+  GitHub: https://github.com/ayesharaniimalik-sudo/cpu-scheduling-simulator
+  Video: https://www.youtube.com/watch?v=mAFoROnOfHs
